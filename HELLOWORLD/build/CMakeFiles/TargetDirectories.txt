@@ -1,0 +1,10 @@
+C:/study/HELLOWORLD/build/CMakeFiles/main.dir
+C:/study/HELLOWORLD/build/CMakeFiles/package.dir
+C:/study/HELLOWORLD/build/CMakeFiles/package_source.dir
+C:/study/HELLOWORLD/build/CMakeFiles/test.dir
+C:/study/HELLOWORLD/build/CMakeFiles/edit_cache.dir
+C:/study/HELLOWORLD/build/CMakeFiles/rebuild_cache.dir
+C:/study/HELLOWORLD/build/CMakeFiles/list_install_components.dir
+C:/study/HELLOWORLD/build/CMakeFiles/install.dir
+C:/study/HELLOWORLD/build/CMakeFiles/install/local.dir
+C:/study/HELLOWORLD/build/CMakeFiles/install/strip.dir

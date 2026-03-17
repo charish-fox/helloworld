@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/study/HELLOWORLD/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  -m64 -g -o CMakeFiles\\main.dir\\src\\main.cpp.obj -c C:\\study\\HELLOWORLD\\src\\main.cpp",
+  "file": "C:\\study\\HELLOWORLD\\src\\main.cpp",
+  "output": "CMakeFiles\\main.dir\\src\\main.cpp.obj"
+}
+]
